@@ -1,18 +1,17 @@
 
 BasedOnStyle: LLVM
 Language: Cpp
-Standard: c++23
 
-IndentWidth: 4
+IndentWidth: 2
 TabWidth: 4
 UseTab: Never
 
-ColumnLimit: 100
+ColumnLimit: 80
 BreakBeforeBraces: Attach
 
-PointerAlignment: Left
-ReferenceAlignment: Left
+PointerAlignment: Right
+ReferenceAlignment: Pointer
 
 SortIncludes: CaseSensitive
-AllowShortFunctionsOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: None
 AllowShortIfStatementsOnASingleLine: Never

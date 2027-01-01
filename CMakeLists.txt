@@ -43,7 +43,15 @@ add_executable(BinaryToolkit
 target_link_libraries(BinaryToolkit PRIVATE BinaryToolkit_lib)
 
 add_executable(Binary_Toolkit_tests
-    "tests/MyTest.cpp"
+    "tests/file_reader_test.cpp"
+    "tests/file_info_test.cpp"
+    "tests/hex_dump_test.cpp"
+    "tests/pattern_search_test.cpp"
+    "tests/statistics_test.cpp"
+    "tests/file_compare_test.cpp"
+    "tests/thread_pool_test.cpp"
+    "tests/error_test.cpp"
+    "tests/cli_test.cpp"
 )
 
 target_link_libraries(Binary_Toolkit_tests
